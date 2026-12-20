@@ -1,62 +1,62 @@
 [
   {
-    "title": "Federer reunites with retiring Wawrinka in doubles for career-capping exhibition night",
-    "desc": "GENEVA (AP) — Roger Federer was the star guest for Stan Wawrinka's career-capping exhibition match night on Saturday as they recreated their 2008 Olympics gold medal-winning doubles partnership.Wawrinka and Federer teamed up to play Andy Murray and Gaël Monfils in a crowd-pleasing two-setter of stellar retirees in the arena that was Switzerland's home venue in their run to the 2014 Davis Cup title.",
-    "image": "https://s.yimg.com/lo/mysterio/api/e6aefd5716e5bc460571a87094083837f9e05570af34357d7085593801737c72/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F430e699b73bc60af0a374913ef64227f.jpg",
-    "source": "Yahoo Sports"
+    "title": "'Never Vance' chants disrupt US vice president's Turning Point speech",
+    "desc": "Vice President JD Vance fought through boos and heckles at Turning Point USA’s annual convention.",
+    "image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/vice-president-jd-vance-speaks-to-reporters-in-the-james-s-b-WLGABPXEVRBLRL5R3IYGBO32Z4.jpg?auth=06a6e13daabdf0789b74819fdd5362b99cc2a0571d32353285c72eacf3a4b05a&quality=70&width=600&height=315&focal=2024%2C1349",
+    "source": "1News"
   },
   {
-    "title": "Holly Ramsay shares cute snap of newborn cheering on Adam Peaty as family feud worsens",
-    "desc": "Holly Ramsay and Olympic swimmer Adam Peaty welcomed a baby girl last month - and the tiny infant is already the sport star's biggest fan as she cheered on his return to the pool",
-    "image": "https://i2-prod.mirror.co.uk/article37990270.ece/ALTERNATES/s1200d/1_Swimming-Glasgow-2026-Commonwealth-Games-Day-6.jpg",
-    "source": "The Mirror"
+    "title": "Bugti links security slide to check post removal",
+    "desc": "Bugti links security slide to check post removal",
+    "image": "https://i.tribune.com.pk/media/images/Sarfraz-Bugti1735767178-0/Sarfraz-Bugti1735767178-0-640x480.webp",
+    "source": "The Express Tribune"
   },
   {
-    "title": "Iowa walks into Tennessee's house, silences 100,000 fans and leaves with a Kirk Ferentz CFP masterpiece",
-    "desc": "Iowa football stunned Tennessee 25-24 at Neyland Stadium in a wild college football playoff game, with Kirk Ferentz's Hawkeyes now headed to the Cotton Bowl.",
-    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/iowa-hawkeyes-tennessee-neyland-stadium.jpg",
-    "source": "Fox News"
+    "title": "US Vice President JD Vance jeered at conservative convention",
+    "desc": "When Vance takes the stage at the Turning Point event, young men in the crowd chant ‘Never Vance’ and ‘End the war’.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T233705Z_367449030_RC27BPABJOH6_RTRMADP_3_USA-TURNING-POINT-1797732191.jpg?resize=1920%2C1440",
+    "source": "Al Jazeera"
   },
   {
-    "title": "Molly Picklum wins back-to-back world titles with historic Pipeline triumph",
-    "desc": "The Central Coast product is the first woman to claim a world title in the water at pro-surfing’s most iconic wave.",
-    "image": "https://static.ffx.io/images/$zoom_0.3281631127607057%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_525%2C$y_639/t_crop_custom/q_86%2Cf_auto/790b3d05c66dbbbd8bd09b9b1c6ba6a95cd1ca29",
+    "title": "PCG: Over 44,000 passengers travel by sea on Dec 20; total holiday traffic tops 817,000",
+    "desc": "More than 45,000 passengers passed through the country's seaports in a six-hour period on Sunday, December 20, as the Philippine Coast Guard (PCG) continued to...",
+    "image": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/20/155253.webp",
+    "source": "Manila Bulletin"
+  },
+  {
+    "title": "Canadiens win in Minnesota for first time in 15 years, beating Wild in OT",
+    "desc": "Dylan Larkin scored 36 seconds into overtime, Jacob Fowler made 42 saves, and the Montreal Canadiens won in Minnesota for the first time in 15 years, beating the Wild 4-3 on Saturday night.",
+    "image": "https://www.tsn.ca/resizer/v2/TGQ5E5WPRRKKBYB6SCTLG63KFE.jpg?smart=true&auth=b2059047377fb7edbcfd6a980387a14ecaf703ceeb0048803a89ba654791a51a&width=1200&height=630",
+    "source": "TSN"
+  },
+  {
+    "title": "Spatio-temporal graph neural network for predicting Red Sea geopolitical shocks on global liner shipping networks and container flows",
+    "desc": "The global container shipping network is highly vulnerable to geopolitical disruptions at strategic bottlenecks. Recent crises in the Red Sea Corridor and the Bab el-Mandeb Strait have presented unprecedented challenges to ocean transit routes between Asia and Europe. The aim of this research is to predict and analyze the data-driven effects of the Red Sea geopolitical shock on the two-way Liner Shipping Bilateral Connectivity Index (LSBCI) and the bilateral container-trade flow intensity. For this purpose, an advanced framework based on spatial-temporal graph neural network (ST-GNN) was developed, which simulates the structural dynamics of the network for 44 major littoral countries (covering more than 90% of global trade) using data from 2006 to 2026. In this research, Saudi Arabia, with its dual-coastal ports on the Red Sea (Jeddah) and the Arabian Gulf (Dammam), was considered as the main case study to assess port resilience and replacement. To evaluate supply chain vulnerabilities, counterfactual disruption scenarios were parameterized by enforcing a 30% to 50% increase in nautical distance ($$\\:\\alpha\\:\\in\\:\\left[\\text{0.30,0.50}\\right]$$) and a 20% to 35% reduction in bilateral connectivity ($$\\:\\beta\\:\\in\\:\\left[\\text{0.20,0.35}\\right]$$) for Suez-dependent trade pairs. In the crisis scenario, the distance matrix and the adjusted transit costs due to rerouting were directly injected as numerical features into the GCN and the attention-based recurrent layers (GRU/Transformer). Methodological evaluations proved that the ST-GNN model, with a coefficient of determination R2 = 0.942 and an error MAE = 0.0142, performs much more accurately than the linear gravity and machine learning model. The simulation of the disturbance scenario showed that the Red Sea blockage caused a severe asymmetric shock, rearranged the connectivity structure of intermediate ports, and significantly increased the trade vulnerability of developing countries. The developed predictive framework provides a dynamic tool for macro-policymakers to formulate smart strategies for global supply chain security resilience.",
+    "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-85031-8/MediaObjects/41598_2026_85031_Fig1_HTML.png",
+    "source": "Nature"
+  },
+  {
+    "title": "4 cybercrime networks busted",
+    "desc": "4 cybercrime networks busted",
+    "image": "https://i.tribune.com.pk/media/images/untitled-design-461761713385-0/untitled-design-461761713385-0-640x480.webp",
+    "source": "The Express Tribune"
+  },
+  {
+    "title": "‘From Saturn’s rings - which can explain the formation of stars - to Earth’s tiny size, Voyager changed our view of space’",
+    "desc": "The Voyager twin space mission was launched in August-September 1977 — on 18th November 2026, it reached one light-day from Earth.",
+    "image": "https://static.toiimg.com/thumb/msid-136888870,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+    "source": "The Times of India"
+  },
+  {
+    "title": "JD Vance heckled and booed as young Republicans vent fury",
+    "desc": "The US Vice President has had a bruising encounter at the Turning Point USA’s annual convention as a heated exchange with a heckler highlighted deep divisions on the right.",
+    "image": "https://static.ffx.io/images/$zoom_0.2523%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_218%2C$y_0/t_crop_custom/q_86%2Cf_auto/a99fad45306af7ea7299633e6af8795923a97e25",
     "source": "SMH.com.au"
   },
   {
-    "title": "Approximately 350K people impacted by cyberattack on Alberta government",
-    "desc": "Premier Danielle Smith told Global News Saturday that the testing system that was breached contained both real and fictitious information that the government is sorting through.",
-    "image": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-    "source": "Global News"
-  },
-  {
-    "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
-    "desc": "Nvidia's upside is greater, but it must have positive headlines to turn it around.",
-    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fda7fa2ad514ff701c421b1c9f478faf7a22990aa-5760x3840.jpg&w=1200&op=resize",
-    "source": "The Motley Fool"
-  },
-  {
-    "title": "Perseverance's radar looked about 120 feet beneath Jezero crater. It found a buried river delta older than the one on the surface",
-    "desc": "The landing site of the Perseverance rover was carefully selected. Orbital observations had already provided evidence suggesting that Jezero Crater once contained a lake fed by a river. Shortly after arriving in 2021, the rover confirmed these hypotheses by identifying carbonate deposits on the crater floor and revealing the detailed...",
-    "image": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/paysage-martien-eau-riviere.webp",
-    "source": "Futura, le média qui explore le monde"
-  },
-  {
-    "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-    "desc": "Cody Gakpo continued his fine record against Tottenham Hotspur with two goals as Liverpool secured a 2-1 victory at Anfield on Saturday evening",
-    "image": "https://i.guim.co.uk/img/media/f01556341c1beba8a2379e6be3f86ac91e794e9a/429_174_3342_2674/master/3342.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=82e7949e9e1a5431d2d0e390a160bbc2",
-    "source": "The Guardian"
-  },
-  {
-    "title": "QantasLink strike: Pilots walk off job amid Christmas travel rush",
-    "desc": "Hundreds of QantasLink pilots have launched industrial action over a lengthy pay dispute, throwing the travel plans of thousands of Aussies into chaos over the Christmas travel period.",
-    "image": "https://content.api.news/v3/images/bin/54cbc9b2b824760e4781024a5d922a19",
-    "source": "News.com.au"
-  },
-  {
-    "title": "What to eat at a hotel breakfast buffet for 6 common holiday scenarios",
-    "desc": "Discover what to eat at a hotel breakfast buffet before hiking, island hopping or food tours, with expert tips on healthy food choices and portion sizes.",
-    "image": "https://dam.mediacorp.sg/image/upload/s--cKG02HIl--/c_crop,h_1125,w_2000,x_0,y_32/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/10/hotel-breakfast-buffet-what-to-eat-hiking-food-tour-island-hopping_3.jpg?itok=tqrHf0uf",
-    "source": "CNA"
+    "title": "JD Vance heckled and booed as young Republicans vent fury",
+    "desc": "The US Vice President has had a bruising encounter at the Turning Point USA’s annual convention as a heated exchange with a heckler highlighted deep divisions on the right.",
+    "image": "https://static.ffx.io/images/$zoom_0.2523%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_218%2C$y_0/t_crop_custom/q_86%2Cf_auto/a99fad45306af7ea7299633e6af8795923a97e25",
+    "source": "The Age"
   }
 ]
